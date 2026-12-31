@@ -21,7 +21,7 @@ public class Main {
     public static void main(String[] args) throws FileNotFoundException {
 
         //Retrieve the file from a direct path
-        File text = new File("C:\\Users\\andre\\IdeaProjects\\CSCI316part1\\src\\Parse");
+        File text = new File("Parse");
 
         //Check to make sure file is found and selected by the program & continue if found otherwise exception is thrown
         if (!text.exists()) {
